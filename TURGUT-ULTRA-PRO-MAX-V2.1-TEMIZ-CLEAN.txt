@@ -3402,6 +3402,14 @@ Yeni
 ||static-eu-cdn.eporner.com^$important
 |eporner.com^$important
 
+@@||startv-tr.2cnt.net^$important
+||membership.theonion.com^
+||3100casibom.com^$important
+||partner.mersobortak.com^$important
+||ws1.mersobahis661.com^$important
+||client-api.mersobahis661.com^$important
+||www.mersobahis661.com^$important
+||www.mersobahis661.com^
 
 
 
