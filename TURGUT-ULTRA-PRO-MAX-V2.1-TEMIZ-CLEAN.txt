@@ -3897,6 +3897,32 @@ Yeni
 ||hammer.94ea5ec4d9701a.click^
 ||tnc-sg.capcutapi.com^
 ||5bf8e73fce1cbaf67c445c439bfd0301aa22daf4.appgw.conviva.com^
+||adserve.donanimhaber.com^
+||adl.mynetreklam.com^
+||tpc.googlesyndication.com^
+||pagead2.googlesyndication.com^
+||c.amazon-adsystem.com^
+||config.ads.vungle.com^
+||cdn2.inner-active.mobi^
+||rt.applovin.com^
+||lazy-tcp.rayjump.com^
+||o-sdk.mediation.unity3d.com^
+||i-sdk.mediation.unity3d.com^
+||unif-id.ssp.inmobi.com^
+||verify.tipobet9949.com^$important
+||cloudfronti.tipobet9949.com^$important
+||tipobet9949.com^$important
+||ca.api.bycasino647.com^$important
+||shared.api.bycasino647.com^$important
+||bycasino647.com^$important
+@@||lbs-lg.swypeconnect.com^$important
+@@||3.datadog.pool.ntp.org^$important
+@@||2.datadog.pool.ntp.org^$important
+@@||with.ourip.info^$important
+@@||nucdn.net^
+@@||azureedge.net^
+@@||alibabacorp.com^
+@@||alibabadns.com^
 
 
 
