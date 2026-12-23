@@ -3963,4 +3963,16 @@ Yeni
 @@||3.datadog.pool.ntp.org^$important
 ||cdn.insurads.com^
 ||pro.ip-api.com^
-
+||webpushr.com^
+||scorecardresearch.com^
+||collector.p.analitik.bik.gov.tr^
+||t.simurg.app^
+@@||appconnect.isbank.com.tr^$important
+@@||emea-mask.wrr.me.apple-dns.net^$important
+||hbopenbid.pubmatic.com^
+@@||dogus-ads-cdn.dygdigital.com^$important
+||statistics.daktilo.com^
+@@||geolocation.onetrust.com^$important
+||smoot-feedback.v.aaplimg.com^
+||adserve.donanimhaber.com^
+||ib.adnxs.com^
