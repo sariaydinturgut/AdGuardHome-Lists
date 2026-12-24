@@ -3704,3 +3704,4 @@ YENI
 ||sessions.bugsnag.com^
 ||sdk-events.inner-active.mobi^
 ||s.nkdyzf.com^
+||configure.rayjump.com^
