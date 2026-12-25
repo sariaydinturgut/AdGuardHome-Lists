@@ -1766,8 +1766,6 @@
 ||eu-swarm-newm.aztekbet12.com^$important
 ||go-cms.aztekbet12.com^$important
 ||cms.aztekbet12.com^$important
-
-
 ||m.aztekbet12.com^$important
 @@||garantibbva.api.dataroid.com^$important
 ||www.120ultrabet.com^$important
@@ -1943,7 +1941,6 @@
 ||go-cms.armabahis451.com^$important
 ||cms.armabahis451.com^$important
 ||rgs-wss.armabahis451.com^$important
-
 ||nonlifelunts.cyou^$important
 ||jr.prahmnatured.com^$important
 ||statistics.betorbet319.com^$important
@@ -2025,7 +2022,6 @@
 ||tr.xhzone.blog^$important
 ||mmby7.evooli.com^$important
 ||mmby7-evooli-com.cdn.ampproject.org^$important
-
 ||adn^$important
 ||adn.bursadabugun.com^$important
 ||adn.medyabar.com^$important
@@ -2618,7 +2614,6 @@ Regex
 ||bonus.playbt82347.com^$important
 ||fra1-ib.msn.com^$important
 ||api.faly.app^$important
-
 ||trkvz.im^$important
 ||ad-v2.bilgin.pro^$important
 ||edge.fedy.io^$important
@@ -2732,7 +2727,6 @@ Regex
 ||zne1-ib.msn^$important
 ||media.aso1.net^$important
 ||https://www.diziyou.one/wp-content/ist.mp4^
-
 ||discountcasino873.com^$important
 ||hovarda586.com^$important
 /(?i)^ad[sx]?[_.-](server|service|system|sdk|sense|serve|api|track|click|log|banner|frame|zone|slot|unit|request|response|delivery|network|exchange|market|tech|core|ops|hub|link|route|proxy|guard|filter|block|shield|safe|clean|pure|free|pro)/
@@ -2922,7 +2916,6 @@ YENI
 ||doeda-viaf.xyz^$important
 ||yi.charkshiite.qpon^$important
 ||longjawcouthe.cfd^$important
-
 ||tr.hit.gemius.pl^
 ||hit.gemius.pl^
 ||consent.cookiebot.com^
@@ -3029,7 +3022,6 @@ YENI
 ||brokolilabs.com^$important
 ||hazine.app^$important
 ||jetbet51.com^$important
-
 ||stablex.go.link^
 ||cruzswim.org^$important
 ||o4co9v2g.doedag286.shop^$important
@@ -3179,7 +3171,6 @@ YENI
 ||amp.xhampccess.net^$important
 ||static-eu-cdn.eporner.com^$important
 |eporner.com^$important
-
 @@||startv-tr.2cnt.net^$important
 ||membership.theonion.com^
 ||3100casibom.com^$important
@@ -3671,7 +3662,6 @@ YENI
 @@||nucdn.net^
 @@||alibabacorp.com^
 @@||alibabadns.com^
-
 ||atv-tr.2cnt.net^
 ||fw.adsafeprotected.com^
 ||s2s.adjust.com^
@@ -3705,3 +3695,4 @@ YENI
 ||sdk-events.inner-active.mobi^
 ||s.nkdyzf.com^
 ||configure.rayjump.com^
+||ads.gadsme.com^
