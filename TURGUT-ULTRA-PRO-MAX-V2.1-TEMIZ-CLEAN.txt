@@ -3480,3 +3480,4 @@ YENI
 ||s.nkdyzf.com^
 ||configure.rayjump.com^
 ||ads.gadsme.com^
+||sac.presage.io^
