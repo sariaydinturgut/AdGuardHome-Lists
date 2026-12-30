@@ -645,8 +645,6 @@
 ||useinsider.com^
 ||efilli.com^
 ||admatic.com.tr^
-||etstur.com^
-||nadirgold.com^
 /(^|\.)ads[0-9-]{0,6}\./
 /(^|\.)adserver[0-9-]{0,6}\./
 /(^|\.)adservice[0-9-]{0,6}\./
@@ -843,17 +841,6 @@
 ||cuty.io^
 ||rb.gy^
 ||cutt.ly^
-||tinyurl.com^
-||bit.ly^
-||goo.gl^
-||ow.ly^
-||buff.ly^
-||t.co^
-||lnkd.in^
-||is.gd^
-||v.gd^
-||tiny.cc^
-||rebrand.ly^
 ||s.id^
 ||zpr.io^
 ||soo.gd^
@@ -872,7 +859,6 @@
 ||w.wiki^
 ||v.ht^
 ||b23.tv^
-||t.me^
 ||vk.cc^
 ||clck.ru^
 ||tiny.one^
@@ -2148,7 +2134,6 @@
 ||betsat1834.com^$important
 ||ganziv.com^$important
 ||gasurvey.gemius.com^$important
-YENİ
 ||2mdn.net^
 ||360yield.com^
 ||4dsply.com^
@@ -2377,7 +2362,6 @@ YENİ
 ||taraftarium24turkiyetv.com^$important
 ||taraftarium24-ps2.com^$important
 ||ads.google.com^$important
-Yeni
 ! GOOGLE SPONSOR ADS - AGH SAFE
 ||www.googleadservices.com^
 ||googleadservices.com/pagead/
@@ -2720,7 +2704,6 @@ Regex
 /(?i)^vidoomy/
 /(?i)^yieldlab/
 /(?i)^zeotap/
-YENI
 /(?i)^ad\.reklam/
 /(?i)^ad\.reklamnative/
 /(?i)^ad\.reklamport/
@@ -2791,7 +2774,7 @@ YENI
 @@||tunnel.googlezip.net^$important
 @@||signal.netbird.io^$important
 @@||api.netbird.io^$important
-@@srv.cdnimages.shop^$important
+@@||srv.cdnimages.shop^$important
 @@||cdnimages.shop^$important
 ||coronisoralogy.cfd^$important
 ||yh.twierglans.cyou^$important
