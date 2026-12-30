@@ -3517,3 +3517,11 @@ YENI
 ||adserver.a24.com.tr^
 ||adsp.ciner.com.tr^
 ||reklam.milliyet.com.tr^
+||adklik.com.tr^
+||ad.ntvmsnbc.com^
+||ads.dogusdigital.com^
+||ads.sondakika.com^
+||ads.radore.net^
+||adsp.haberturk.com^
+||ads.motosiklet.net^
+||ads.gencgazete.net^
