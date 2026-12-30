@@ -3715,3 +3715,9 @@ YENI
 ||richads.com^
 ||richpops.com^
 ||setupad.com^
+||adimg.rekmob.com^
+||ads.creative-serving.com^
+||ads.macsonuclari.mobi^
+||ads.web.tr^
+||advertising.bulurum.com^
+||refbanners.website^
