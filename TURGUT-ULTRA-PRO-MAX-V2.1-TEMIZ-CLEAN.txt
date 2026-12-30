@@ -3588,3 +3588,5 @@ YENI
 ||cinerreklam.com.tr^
 ||medyanative.com^
 ||mynetreklam.com^
+||banners.tempobet.com^
+||perabetads.com^
