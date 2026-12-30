@@ -3512,3 +3512,8 @@ YENI
 ||sportsp2p.net^$important
 ||s.viibjsui.com^$important
 ||s.viieqcjw.com^$important
+||ad.dline.com.tr^
+||ads.yenimedya.com.tr^
+||adserver.a24.com.tr^
+||adsp.ciner.com.tr^
+||reklam.milliyet.com.tr^
