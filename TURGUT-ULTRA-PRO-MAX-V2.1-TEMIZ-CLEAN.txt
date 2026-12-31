@@ -73546,3 +73546,4 @@ Regex
 ||zyodb.com^
 ||zyyj97.webwave.dev^
 ||zzty10.com^
+||exdynsrv.com^
