@@ -128164,3 +128164,12 @@ Regex
 ||adexchangetracker.com^
 ||accutracking.com^
 ||ace-adserver.com^
+||openadapi.fancydsp.com^
+||adse.ximalaya.com^
+||adse.wsa.ximalaya.com^
+||adsebs.ximalaya.com^
+||ads.service.kugou.com^
+||ads-api-o.api.leiniao.com^
+||adsmind.gdtimg.com^
+||adsdk.vivo.com.cn^
+||adv.sec.miui.com^
