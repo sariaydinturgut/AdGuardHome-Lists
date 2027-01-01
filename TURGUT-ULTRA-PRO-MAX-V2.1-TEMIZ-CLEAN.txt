@@ -103809,7 +103809,6 @@ Regex
 ||hemiporn.com^
 ||henbaneporn.com^
 ||henrydougalerotica.com^
-||hentai.ad^
 ||hentai.africa^
 ||hentai.ar^
 ||hentai.cat^
@@ -106173,7 +106172,6 @@ Regex
 ||ixiporn.fyi^
 ||ixiporn.live^
 ||ixiporn.nexus^
-||ixiporn.poker^
 ||ixiporn.quest^
 ||ixiporn.rodeo^
 ||ixiporn.tel^
@@ -107242,7 +107240,6 @@ Regex
 ||lenceria-erotica-masculina-sexshop.com^
 ||lenceria-sexshop-erotica.com^
 ||lenjerieerotica.ro^
-||lenporno.bet^
 ||lenporno.homes^
 ||lenporno.live^
 ||lenporno.online^
@@ -119425,7 +119422,6 @@ Regex
 ||pornsapp.com^
 ||pornsardine.com^
 ||pornsarplatinum.com^
-||pornsatom.bet^
 ||pornsatom.lol^
 ||pornsauce.com^
 ||pornsaucensfw.com^
@@ -120385,7 +120381,6 @@ Regex
 ||porntub.cyou^
 ||porntub8k.com^
 ||porntube.best^
-||porntube.bet^
 ||porntube.blog^
 ||porntube.cam^
 ||porntube.cc^
@@ -120509,7 +120504,6 @@ Regex
 ||pornudeo.com^
 ||pornuganda.com^
 ||pornuh.click^
-||pornuha.bet^
 ||pornuha.lat^
 ||pornuha.lol^
 ||pornuha.name^
