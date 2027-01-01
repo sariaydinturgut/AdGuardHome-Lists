@@ -128145,3 +128145,17 @@ Regex
 ||webmining.co^
 ||wp-monero-miner.de^
 ||www.monero-miner.com^
+||123movies.com^
+||1337x.com^
+||fmovies.to^
+||fmovies.co^
+||eztv.re^
+||eztv.ag^
+||ettv.tv^
+||thepiratebay.org^
+||kickass.to^
+||kickass.so^
+||limetorrents.info^
+||nyaa.si^
+||piratebay.org^
+||torrent9.to^
