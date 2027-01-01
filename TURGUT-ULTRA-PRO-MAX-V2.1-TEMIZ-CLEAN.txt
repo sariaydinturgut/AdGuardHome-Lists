@@ -128099,3 +128099,7 @@ Regex
 ||zzpornstars.com^
 ||zzzporno.org^
 ||zzzpornopotral.eu^
+||xn--41a.xn----8sbivjiocsggj.xn--p1ai^
+||xn--80ajjchqepikd1b.xn--80asehdb^
+||xn--b1afonddk2l.xn--p1ai^
+||xn--k1affefe.xn--p1ai^
