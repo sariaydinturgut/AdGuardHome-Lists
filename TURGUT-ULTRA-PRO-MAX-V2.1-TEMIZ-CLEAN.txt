@@ -128159,3 +128159,8 @@ Regex
 ||nyaa.si^
 ||piratebay.org^
 ||torrent9.to^
+||ads-tracking.com^
+||adbeacon.com^
+||adexchangetracker.com^
+||accutracking.com^
+||ace-adserver.com^
